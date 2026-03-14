@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripBudget Pro | Blue Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="circles">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="header">
+            <div class="logo-area">
+                <div class="icon-circle"><i class="fas fa-plane-departure"></i></div>
+                <div>
+                    <h1>TripBudget<span>Pro</span></h1>
+                    <p>Planificación Inteligente de Viajes</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="layout">
+            <section class="form-side">
+                <div class="info-bubble">
+                    <p><i class="fas fa-info-circle"></i> Ingresa tus datos para analizar la viabilidad y categoría de tu viaje.</p>
+                </div>
+
+                <form id="budget-form">
+                    <div class="input-grid">
+                        <div class="input-box">
+                            <label>Destino</label>
+                            <div class="input-wrapper">
+                                <img src="destino.png" alt="icon">
+                                <input type="text" id="destino" placeholder="Ej: Madrid">
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label>Días de viaje</label>
+                            <div class="input-wrapper">
+                                <img src="dias.png" alt="icon">
+                                <input type="number" id="duracion" placeholder="0">
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label>Presupuesto Total ($)</label>
+                            <div class="input-wrapper">
+                                <img src="presupuesto.png" alt="icon">
+                                <input type="number" id="presupuesto-total" placeholder="0.00">
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label>Transporte Total</label>
+                            <div class="input-wrapper">
+                                <img src="transporte.png" alt="icon">
+                                <input type="number" id="transporte" placeholder="Pasajes">
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label>Alojamiento / Noche</label>
+                            <div class="input-wrapper">
+                                <img src="alojamiento.png" alt="icon">
+                                <input type="number" id="alojamiento" placeholder="Costo noche">
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label>Comida Diaria</label>
+                            <div class="input-wrapper">
+                                <img src="comida.png" alt="icon">
+                                <input type="number" id="comida" placeholder="Gasto promedio">
+                            </div>
+                        </div>
+                        <div class="input-box full">
+                            <label>Actividades Diarias</label>
+                            <div class="input-wrapper">
+                                <img src="actividades.png" alt="icon">
+                                <input type="number" id="actividades" placeholder="Tours y extras">
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-main">ANALIZAR VIAJE</button>
+                </form>
+            </section>
+
+            <section id="result-side" class="result-side hidden">
+                <div class="glass-card">
+                    <h3>Reporte de Análisis</h3>
+                    <div id="status-chip" class="chip">PROCESANDO...</div>
+                    
+                    <div class="balance-display">
+                        <span id="balance-label">DIFERENCIA</span>
+                        <h2 id="final-amount">$0</h2>
+                    </div>
+
+                    <div class="category-pills">
+                        <div class="pill eco">💚 Económico</div>
+                        <div class="pill mod">💛 Moderado</div>
+                        <div class="pill lux">🔴 Lujoso</div>
+                    </div>
+
+                    <div class="details-list">
+                        <div class="detail-item">
+                            <span>Inversión Total Estimada:</span>
+                            <span id="total-calc" class="val">$0</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
